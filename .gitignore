@@ -1,0 +1,21 @@
+# Datasets
+shuttle_byhand/
+shuttle_byhand_new/
+yolov8_output/
+dualtest/
+VisioFirm_YOLO/
+VisioFirm_YOLO.zip
+BasicsOfArtificialIntelligense.v2i.yolov8/
+badminton.v1i.yolov8/
+
+# Training run outputs
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

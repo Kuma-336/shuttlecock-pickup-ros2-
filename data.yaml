@@ -1,0 +1,13 @@
+VisioFirm:
+  Software: VisioFirm
+  contributor: ''
+  date_created: '2025-09-27'
+  project_description: ''
+  project_name: VisioFirm
+  year: 2025
+names:
+- badminton
+nc: 1
+test: test/images
+train: train/images
+val: val/images
